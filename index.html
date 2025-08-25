@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance Competition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Page -->
+    <div id="welcome" class="page active">
+        <h1>Welcome to the Dance Competition</h1>
+        <p>Showcase your talent and compete with the best dancers!</p>
+        <button onclick="showPage('register')">Register Now</button>
+    </div>
+    <!-- Registration Page -->
+    <div id="register" class="page">
+        <h1>Dance Competition Registration</h1>
+        <form id="registrationForm" onsubmit="return validateForm()">
+            <label>Full Name:</label>
+            <input type="text" id="fullName" placeholder="Enter your full name">
+            <label>Email (KPRIET only):</label>
+            <input type="email" id="email" placeholder="example@kpriet.ac.in">
+            <label>Phone Number:</label>
+            <input type="text" id="phone" placeholder="9876543210 or +91-9876543210">
+            <label>ZIP / PIN Code:</label>
+            <input type="text" id="pincode" placeholder="6 digit PIN">
+            <label>Date of Birth (DD-MM-YYYY or YYYY-MM-DD):</label>
+            <input type="text" id="dob" placeholder="DD-MM-YYYY or YYYY-MM-DD">
+            <label>Password:</label>
+            <input type="password" id="password" placeholder="Abc@1234">
+            <label>Confirm Password:</label>
+            <input type="password" id="confirmPassword" placeholder="Re-enter password">
+            <label>Gender:</label>
+            <div class="gender-options">
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+            <div class="terms">
+                <input type="checkbox" id="terms">
+                <label for="terms">I accept the Terms and Conditions</label>
+            </div>
+            <input type="submit" value="Register">
+        </form>
+    </div>
+    <!-- Success Page -->
+    <div id="success" class="page">
+        <h1>Registration Successful!</h1>
+        <p>Thank you for registering. We look forward to seeing you at the competition!</p>
+        <button onclick="showPage('welcome')">Go to Home</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

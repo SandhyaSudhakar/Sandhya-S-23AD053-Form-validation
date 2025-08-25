@@ -1,0 +1,93 @@
+/* Set default font, background color, and remove default margins/padding */
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+/* Hide all pages by default and center their content */
+.page {
+    display: none;
+    text-align: center;
+    padding: 50px;
+}
+/* Show the currently active page */
+.active {
+    display: block;
+}
+/* Style for main headings */
+h1 {
+    font-size: 2.5rem;
+    color: #333;
+}
+/* Style for paragraphs */
+p {
+    font-size: 1.2rem;
+    color: #666;
+}
+/* Style for buttons, links, and submit inputs */
+a, button, input[type="submit"] {
+    background: #007bff;
+    color: #fff;
+    padding: 12px 24px;
+    margin-top: 20px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+/* Hover effect for buttons, links, and submit inputs */
+a:hover, button:hover, input[type="submit"]:hover {
+    background: #0056b3;
+}
+/* Style for form container */
+form {
+    max-width: 400px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+/* Style for form labels */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+/* Style for text inputs and dropdowns */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+/* Align gender radio buttons horizontally with space between them */
+.gender-options {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 15px 0;
+}
+/* Style each gender label (radio + text) */
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+}
+/* Align terms checkbox and label horizontally */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    font-weight: normal;
+}
+/* Ensure checkbox does not take full width */
+.terms input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
